@@ -71,6 +71,17 @@ Extracts Zomato invoices, analyzes spending patterns, sends reports and budget a
 
 ---
 
+### Call Center & Voice Analytics
+
+#### [Call Quality Audit Pipeline](https://github.com/chintalaanvesh/call-quality-audit-pipeline)
+**Stack:** n8n · BigQuery · AssemblyAI · GPT-4o · Google Sheets
+
+Automated AI auditing of inbound call-center recordings — transcribes every call (Hindi/Hinglish-aware) and scores agent performance against a structured rubric (greeting, closure, resolution, empathy, communication, sentiment). Includes a resumable one-time backfill mode for historical call batches that survives a crashed run and explicitly flags failed transcriptions instead of silently marking them done.
+
+![Call Quality Audit Pipeline Workflow](assets/call-quality-audit-pipeline.png)
+
+---
+
 ### Multimodal & Vision Pipelines
 
 #### [Ad Variable Extraction](https://github.com/chintalaanvesh/ad-variable-extraction)
@@ -123,7 +134,8 @@ git clone https://github.com/chintalaanvesh/<project-name>.git
 | Orchestration | n8n (self-hosted or cloud) |
 | LLMs | Claude (Anthropic), GPT-4o (OpenAI), Gemini (Google) |
 | Vision / Multimodal | Claude Vision, GPT-4o Vision, Gemini Imagen 4.0 |
-| Databases | PostgreSQL, Supabase |
+| Databases | PostgreSQL, Supabase, BigQuery |
+| Transcription | AssemblyAI |
 | Storage / Media | Cloudinary, Google Drive |
 | Frontend | Next.js, TypeScript |
 | Notifications | Telegram, Twilio (WhatsApp / SMS), SendGrid |
