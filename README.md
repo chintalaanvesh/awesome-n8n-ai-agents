@@ -82,6 +82,16 @@ Automated AI auditing of inbound call-center recordings — transcribes every ca
 
 ---
 
+### AI Workflow Measurement
+
+#### [Audit where n8n model token counts come from](https://github.com/neomundi-io/neomundi-integrations/tree/main/integrations/n8n)
+**Stack:** n8n · Ollama · NeoMundi
+
+An importable workflow for comparing provider-returned token usage with local estimates on a support-ticket classification example. The example uses synthetic tickets and keeps submission disabled. See the [workflow JSON](https://github.com/neomundi-io/neomundi-integrations/blob/main/integrations/n8n/examples/06_demo_entreprise_provenance_decompte.json) and the installation guide for the self-hosted community node.
+
+---
+
+
 ### Multimodal & Vision Pipelines
 
 #### [Ad Variable Extraction](https://github.com/chintalaanvesh/ad-variable-extraction)
